@@ -94,3 +94,17 @@ Reply in the user's language (English or Vietnamese). Keep identifiers, commands
 - A sub-skill hard stop that only confirms target path, overwrite or numbering is satisfied by the lifecycle's earlier approval of the exact file list. Hard stops that approve content (draft approval, status) still apply.
 - Inside a lifecycle keep the lifecycle's progress label; the sub-skill's own step label is used only when it runs standalone.
 - In a re-test round, existing artifacts get an appended `Round N` section instead of a question.
+
+## 12. Project root
+
+1. If the project is a subfolder of a larger git repository (git toplevel differs from the project folder), the project root is the folder the user named, else the folder containing the project's manifest.
+2. Pass it explicitly to scripts (`--root`), keep `plan/`, `qa-artifacts/` and `docs/` under it, and scope `git log` / `git diff` to that path.
+
+## 13. Uncommitted work and non-main base
+
+1. Name the base branch explicitly (ask or read it from the repo); never assume `main`.
+2. Uncommitted work is snapshotted to a scratch branch with a temporary index (`GIT_INDEX_FILE`), never with `git stash`, so the working tree and the user's staging area stay untouched.
+
+## 14. Placeholder language
+
+The placeholder token follows the language of the document it sits in: `[Needs input: ...]` in an English document, `[Cần bổ sung: ...]` in a Vietnamese one. Do not mix both in one file; a template's fixed token is translated when the template is filled (section 3).

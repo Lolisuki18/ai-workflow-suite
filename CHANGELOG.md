@@ -4,6 +4,13 @@ Format: newest first. Skills are prompts, so "breaking" means a change in behavi
 
 ## [Unreleased]
 
+### Added
+- `CONVENTIONS.md` sections 12 (project root), 13 (uncommitted work and non-main base) and 14 (placeholder language).
+- Eval case `delivery-lifecycle/evals/small-scope-merged-stops-and-round-append`.
+
+### Changed
+- `delivery-lifecycle`: small change merges stops into three, commit order (self-review on the uncommitted diff, commit after the message), handoff note never claims its own commit hash, kickoff detects a cited but missing plan and passes `--root`, a new feature on a QA'd module appends a Round, gate 3 -> 4 for inherited defects and test defects, stale ops docs fixed in Stage 4, sub-skills loaded per stage and must not re-ask kickoff answers (also in `references/handoff-map.md`).
+
 ## [1.0.0] - 2026-11-27
 
 ### Added
