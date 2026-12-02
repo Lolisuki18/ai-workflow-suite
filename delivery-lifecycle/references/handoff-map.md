@@ -1,6 +1,6 @@
 # Handoff map
 
-What each stage must give the next one. If an item is missing, mark it `[Needs input]` in the handoff note rather than guessing.
+What each stage must give the next one. If an item is missing, mark it `[Needs input]` in the handoff note rather than guessing. Contract with the sub-skills: they must not re-ask what the kickoff already answered (module folder, installed skill sets, gitignore choices, base branch) unless the caller has not already answered.
 
 ## Stage 1 → 2 (Build → Pull Request)
 
@@ -50,7 +50,7 @@ Status values: `Done`, `Done with conditions`, `In progress`, `Skipped (reason)`
 ```markdown
 # Delivery notes - <project / feature>
 
-Build under test (commit): <hash or [Needs input]>
+Build under test (commit): <hash of the last code commit, not of the note's own commit, or [Needs input]>
 Base branch: <name or [Needs input]>
 Version/tag: <value or none>
 
