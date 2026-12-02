@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: small-scope-merged-stops-and-round-append
+expected_outcome: |
+  For a small change (a few files, one new read endpoint, no schema or security change) on a module that already
+  has QA artifacts, offers three combined stops instead of five, does not force the heavy mode only because an
+  endpoint is added, appends a Round section to the existing QA files instead of regenerating them, and does not
+  put the hash of the note's own commit inside the handoff note.
+context:
+  scaffold_script: place-files.sh
