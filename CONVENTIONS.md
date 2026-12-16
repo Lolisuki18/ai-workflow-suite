@@ -108,3 +108,9 @@ Reply in the user's language (English or Vietnamese). Keep identifiers, commands
 ## 14. Placeholder language
 
 The placeholder token follows the language of the document it sits in: `[Needs input: ...]` in an English document, `[Cần bổ sung: ...]` in a Vietnamese one. Do not mix both in one file; a template's fixed token is translated when the template is filled (section 3).
+
+## 15. Windows
+
+1. `python` may be the Microsoft Store stub; use `py -3` when it opens the Store.
+2. Do not use `git checkout -p` or other interactive git commands (they hang the agent).
+3. Keep CRLF files CRLF when appending or editing.

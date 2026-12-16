@@ -9,6 +9,7 @@ Format: newest first. Skills are prompts, so "breaking" means a change in behavi
 - Eval case `delivery-lifecycle/evals/small-scope-merged-stops-and-round-append`.
 
 ### Changed
+- `delivery-lifecycle` (round 2): stage label required on user-facing messages and stop prompts (tool-only turns exempt); `<plan>:Rn` defined for date-named plans; merged stop may use a Draft plan, light-mode dev-lifecycle still writes a minimal plan with R-ids; stale docs listed as `stale, not updated`; handoff note form for a second feature in a module. `CONVENTIONS.md` section 15 (Windows); sections 10 and delivery both say about 5 files.
 - `delivery-lifecycle`: small change merges stops into three, commit order (self-review on the uncommitted diff, commit after the message), handoff note never claims its own commit hash, kickoff detects a cited but missing plan and passes `--root`, a new feature on a QA'd module appends a Round, gate 3 -> 4 for inherited defects and test defects, stale ops docs fixed in Stage 4, sub-skills loaded per stage and must not re-ask kickoff answers (also in `references/handoff-map.md`).
 
 ## [1.0.0] - 2026-11-27
