@@ -81,3 +81,5 @@ Not run / failing items: <own list>
 ```
 
 Keep the Decisions block last (own heading) so new stage sections are never appended below it.
+
+**Second feature in the same module:** keep the module path and the file, add a `## Feature N (<date>) - plan <id>` block (own stages and results, new plan id as in `<plan>:Rn`) before Decisions, list one build under test per feature in the header, and append Decisions rows.
