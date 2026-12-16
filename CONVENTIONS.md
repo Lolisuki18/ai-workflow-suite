@@ -14,7 +14,7 @@ Every orchestrator and multi-step skill starts each reply with a label so rules 
 | docs-lifecycle | `[Docs Phase X/4: Name]` |
 | Single skills with steps | `[<Short name> X/N: Step]`, for example `[Bug 3/5: Root cause]`, `[Sec 2/4: Deep check]` |
 
-Labels stay in English whatever the reply language.
+Labels stay in English whatever the reply language. In a single autonomous run (no user turn between steps) the label still opens each step's section of the output, and a skipped step is labelled `[<Family> X/N: skipped - reason]`.
 
 ## 2. Hard stops
 
