@@ -49,7 +49,7 @@ In an English reply write `[Needs input: ...]`. Templates may hold the fixed Vie
 | Folder | Owner | Content |
 |---|---|---|
 | `plan/` | `feature-plan-writer` | numbered plans, git-ignored by default |
-| `qa-artifacts/` (module: `qa-artifacts/<module>/`) | `qa-lifecycle` and QA skills | `01`-`05` numbered files, plus `02b`, `03c`, `04b`; tools in `tools/` |
+| `qa-artifacts/` (module: `qa-artifacts/<module>/`) | `qa-lifecycle` and QA skills | `00-kickoff.md` (kickoff decisions, e.g. `Release gate: on|off`), `01`-`05` numbered files, plus `02b`, `03c`, `04b`; tools in `tools/` |
 | `docs/` (module: `docs/<module>/`) | `docs-lifecycle` and docs skills | `adr/`, `api/`, `diagrams/`, `runbook.md`, `_evidence.md`, `README.md` |
 | repo root | `readme-writer`, `changelog-release-notes-writer` | `README.md`, `CHANGELOG.md` |
 | project root | `delivery-lifecycle` | `delivery-notes.md` (module: `delivery-notes-<module>.md`) |
