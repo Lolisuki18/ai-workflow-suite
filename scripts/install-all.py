@@ -32,7 +32,7 @@ PROFILES = {
                 "pre-pr-self-review", "pr-description-writer", "pr-review-writer", "commit-message-writer"],
     "dev": ["dev-lifecycle", "feature-plan-writer", "test-case-writer", "codebase-auditor", "bug-investigator",
             "refactor-planner", "security-reviewer", "migration-writer", "code-explainer", "ci-cd-setup",
-            "performance-profiler"],
+            "performance-profiler", "web-launch-checker"],
     "qa": ["qa-lifecycle", "qa-test-plan-writer", "qa-test-matrix-writer", "qa-e2e-writer", "qa-defect-writer",
            "qa-summary-reporter", "qa-api-tester", "qa-nonfunctional-writer", "qa-regression-planner",
            "qa-accessibility-auditor"],

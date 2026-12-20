@@ -5,6 +5,7 @@ Format: newest first. Skills are prompts, so "breaking" means a change in behavi
 ## [Unreleased]
 
 ### Added
+- `web-launch-checker` (dev repo, skill 46) registered: `dev` profile in `scripts/install-all.py`, skill count 45 to 46 in the README, plugin description in `marketplace.json`.
 - `CONVENTIONS.md` sections 12 (project root), 13 (uncommitted work and non-main base) and 14 (placeholder language).
 - Eval case `delivery-lifecycle/evals/small-scope-merged-stops-and-round-append`.
 

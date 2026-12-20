@@ -9,7 +9,7 @@
     {
       "name": "dev-workflow-skills",
       "version": "1.0.0",
-      "description": "Eleven agent skills from idea to audited code: lifecycle, plans, tests, audit, bug investigation, refactor, security review, migration, code explainer performance profiling and CI/CD setup.",
+      "description": "Twelve agent skills from idea to audited code: lifecycle, plans, tests, audit, bug investigation, refactor, security review, migration, code explainer performance profiling, CI/CD setup and a pre-launch website check.",
       "source": {
         "source": "github",
         "repo": "Lolisuki18/dev-workflow-skills"
